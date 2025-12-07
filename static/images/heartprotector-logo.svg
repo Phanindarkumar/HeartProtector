@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Outer Shield -->
+    <path d="M100 20L30 50V120C30 164.2 100 180 100 180C100 180 170 164.2 170 120V50L100 20Z" fill="#1a6b7a" stroke="#fff" stroke-width="4"/>
+    
+    <!-- Heart -->
+    <path d="M100 120C100 120 120 100 125 95C140 80 140 60 125 50C110 40 100 50 100 60C100 50 90 40 75 50C60 60 60 80 75 95C80 100 100 120 100 120Z" fill="#e74c3c"/>
+    
+    <!-- Heart Pulse -->
+    <path d="M70 80L60 105H50M100 80L90 100M130 80L120 95H110" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    
+    <!-- Cross -->
+    <rect x="90" y="135" width="20" height="10" rx="2" fill="#fff"/>
+    <rect x="95" y="130" width="10" height="20" rx="2" fill="#fff"/>
+</svg>
